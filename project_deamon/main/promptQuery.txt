@@ -1,0 +1,5 @@
+read file /home/etherealmech/eclipse-workspace/project_deamon/data/extracts/options_analysis_results.csv
+use seaborn to plot strkpric where is_max_pain_ce is TRUE and is_max_pain_pe is TRUE vs the traddt 
+plot undrlygpric_ce vs traddt on the primary axis. Keep the yaxis range  to 10000 above and below he mean value
+plot the implied_volatility_ce vs traddt and put it on secondary axis
+add legend on top right corner

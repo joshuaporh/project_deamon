@@ -1,0 +1,19 @@
+Algorithm
+
+1. Data 
+	extract the data for Nifty futures. Current and next expiry
+	extract the data for opt based on expiry
+		extract for month end expiry
+		extract for expiry being traded.
+		if the expiry is month end then only month end.
+ 	
+	
+2. Filter
+	filter the strike price 
+		calculate the iv for every strike
+		calculate the delta and theta for every strike
+	
+3. Risk/Reward
+
+4. Execution
+ 

@@ -1,0 +1,35 @@
+Read the file cm_data.csv in folder C:\python_workspace\project_deamon\data.
+
+Convert d1_date to day of month and keep it on column d1_date_dm.
+
+Convert d1_date to day of week and keep it on column d1_date_dw. 
+
+Take d1_date_dm,d1_date_dw, cm1_close, cm_chg, delper, tqdq,ttltrfvald1,ttltrfvalavg,d1_mf,d1_del_mf as features
+The data is a timeseries data with d1_date as index. The data is sorted ascending order by d1_date.
+
+Calculate the zscore for  cm1_close, cm_chg, delper, tqdq,ttltrfvald1,ttltrfvalavg,d1_mf,d1_del_mf and keep them in a new column with same name with _z appended to it.
+
+create  feature set 1 with d1_date,d1_date_dm,d1_date_dw,cm1_close, cm_chg, delper, tqdq,ttltrfvald1,ttltrfvalavg,d1_mf,d1_del_mf
+
+create  feature set 2 with d1_date,d1_date_dm,d1_date_dw,cm1_close , cm_chg_z, delper_z, tqdq_z,ttltrfvald1_z,ttltrfvalavg_z,d1_mf_z,d1_del_mf_z
+
+Output the dataframe into a csv file with the name cm_data_final.csv
+
+Use KMeans clustering to generate labels for the feature set 1 groups.  
+
+Use KMeans clustering to generate labels for the feature set 2 groups. 
+
+Take the dataset where d1_date is less than or equal to 08-05-25 in DD-MM-YY format .
+
+Split the dataset by taking 70% of features for training and 25% for testing. Leave the 4% for validation.
+
+
+Use KNN model to create a model for feature set 2 to predcit cm_chg and save the model in a pickle file with the name cm_model.pkl under C:\python_workspace\project_deamon\picklefiles. Overwrite the file if it exists.
+
+List the highest correlated features with cm1_close and cm_chg from feature set 1. 
+
+List the highest correlated features with cm1_close and cm_chg from feature set 1.
+
+Predict the cm_chg,cm1_close using saved model for d1_date in the range of 2023-05-06 to 2023-05-16.
+
+Plot a line chart of d1_date vs cm1_close for predicted and actual values.
